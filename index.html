@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitVerse для Python-команд | Гид по совместной разработке</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Шапка с навигацией -->
+    <header class="header">
+        <div class="container header__inner">
+            <a href="#" class="logo">
+                <span class="logo__mark">G</span>
+                <span class="logo__text">GitVerse<span class="logo__accent">Guide</span></span>
+            </a>
+            <nav class="nav" id="nav">
+                <a href="#about" class="nav__link">О платформе</a>
+                <a href="#features" class="nav__link">Возможности</a>
+                <a href="#workflow" class="nav__link">Рабочий процесс</a>
+                <a href="#cicd" class="nav__link">CI/CD для Python</a>
+                <a href="#faq" class="nav__link">FAQ</a>
+            </nav>
+            <div class="header__actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Переключить тему">
+                    <svg class="theme-toggle__icon" viewBox="0 0 24 24" width="20" height="20">
+                        <path class="sun" d="M12 17a5 5 0 1 0 0-10 5 5 0 0 0 0 10zm0-2a3 3 0 1 1 0-6 3 3 0 0 1 0 6zM11 1h2v3h-2V1zm0 19h2v3h-2v-3zM3.5 4.9l1.4-1.4 2.1 2.1-1.4 1.4-2.1-2.1zm13.4 13.4l1.4-1.4 2.1 2.1-1.4 1.4-2.1-2.1zM1 11h3v2H1v-2zm19 0h3v2h-3v-2zM4.9 20.5l-1.4-1.4 2.1-2.1 1.4 1.4-2.1 2.1zM18.3 7.1l-1.4-1.4 2.1-2.1 1.4 1.4-2.1 2.1z"/>
+                        <path class="moon" d="M12.3 2a9 9 0 0 0 0 18 7 7 0 0 1 0-18z" fill="currentColor"/>
+                    </svg>
+                </button>
+                <button class="burger" id="burger" aria-label="Меню">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero -->
+        <section class="hero">
+            <div class="container hero__inner">
+                <div class="hero__content">
+                    <span class="badge">Командная разработка · Python</span>
+                    <h1 class="hero__title">GitVerse — единая среда для вашей Python-команды</h1>
+                    <p class="hero__subtitle">
+                        Git-репозитории, код-ревью, задачи, CI/CD и AI-ассистент — всё в одной экосистеме. 
+                        Настройте совместную работу за считанные минуты.
+                    </p>
+                    <div class="hero__actions">
+                        <a href="#workflow" class="btn btn--primary">Как начать</a>
+                        <a href="#cicd" class="btn btn--ghost">Пример CI/CD для Python</a>
+                    </div>
+                </div>
+                <div class="hero__visual">
+                    <div class="code-window">
+                        <div class="code-window__bar">
+                            <span class="dot dot--red"></span>
+                            <span class="dot dot--yellow"></span>
+                            <span class="dot dot--green"></span>
+                            <span class="code-window__title">gitverse / python-project</span>
+                        </div>
+                        <pre class="code-window__body"><code><span class="c-keyword">git</span> clone git@gitverse.ru:team/python-app.git
+<span class="c-keyword">cd</span> python-app
+<span class="c-keyword">git</span> checkout -b feature/auth
+<span class="c-comment"># ... разработка ...</span>
+<span class="c-keyword">git</span> add .
+<span class="c-keyword">git</span> commit -m <span class="c-string">"feat: добавить JWT-аутентификацию"</span>
+<span class="c-keyword">git</span> push origin feature/auth</code></pre>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- О платформе -->
+        <section id="about" class="section">
+            <div class="container">
+                <div class="section__header">
+                    <span class="section__tag">Обзор</span>
+                    <h2 class="section__title">Что такое GitVerse и почему Python-команды выбирают его</h2>
+                    <p class="section__desc">
+                        GitVerse — это AI-first платформа для работы с кодом в формате «всё в одном». 
+                        Она объединяет систему контроля версий Git, инструменты управления проектами, 
+                        автоматизацию CI/CD, облачные рабочие среды и AI-ассистента GigaCode[reference:0].
+                    </p>
+                </div>
+                <div class="about-grid">
+                    <div class="about-card">
+                        <div class="about-card__icon">⚡</div>
+                        <h3>Полная совместимость с Git</h3>
+                        <p>Все стандартные операции — клонирование, коммиты, ветвление, слияние — работают без изменений. Используйте привычный Git-клиент или веб-интерфейс[reference:1].</p>
+                    </div>
+                    <div class="about-card">
+                        <div class="about-card__icon">🐍</div>
+                        <h3>Python «из коробки»</h3>
+                        <p>Платформа особенно хорошо интегрирована с Python: от подсветки синтаксиса до готовых шаблонов CI/CD для Django, Flask и FastAPI[reference:2].</p>
+                    </div>
+                    <div class="about-card">
+                        <div class="about-card__icon">👥</div>
+                        <h3>Совместная работа</h3>
+                        <p>Запросы на слияние, код-ревью, защита веток и управление командами — всё необходимое для комфортной командной разработки[reference:3].</p>
+                    </div>
+                    <div class="about-card">
+                        <div class="about-card__icon">🤖</div>
+                        <h3>AI-ассистент GigaCode</h3>
+                        <p>Анализирует контекст и предлагает готовые конструкции кода. Поддерживает более 15 языков, включая Python[reference:4].</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Возможности -->
+        <section id="features" class="section section--alt">
+            <div class="container">
+                <div class="section__header">
+                    <span class="section__tag">Экосистема</span>
+                    <h2 class="section__title">Всё для командной разработки в одном месте</h2>
+                </div>
+                <div class="features-list">
+                    <div class="feature">
+                        <div class="feature__num">01</div>
+                        <div class="feature__content">
+                            <h3>Управление репозиториями</h3>
+                            <p>Создавайте публичные и приватные репозитории, настраивайте права доступа через соавторов или команды, импортируйте проекты из GitHub, GitLab и Gitea с полной историей коммитов[reference:5].</p>
+                        </div>
+                    </div>
+                    <div class="feature">
+                        <div class="feature__num">02</div>
+                        <div class="feature__content">
+                            <h3>Запросы на слияние и код-ревью</h3>
+                            <p>Обсуждайте изменения, оставляйте комментарии к строкам кода, запрашивайте ревью у коллег и защищайте ключевые ветки от прямых пушей.</p>
+                        </div>
+                    </div>
+                    <div class="feature">
+                        <div class="feature__num">03</div>
+                        <div class="feature__content">
+                            <h3>Задачи, вики и доски</h3>
+                            <p>Планируйте спринты, ведите документацию и отслеживайте прогресс, не покидая платформу. Интеграция с коммитами и PR ускоряет обратную связь.</p>
+                        </div>
+                    </div>
+                    <div class="feature">
+                        <div class="feature__num">04</div>
+                        <div class="feature__content">
+                            <h3>CI/CD на основе GitHub Actions</h3>
+                            <p>Синтаксис и рантайм совместимы с GitHub Actions, поэтому можно переиспользовать существующие actions из маркетплейса[reference:6]. Запускайте линтеры, тесты и деплой при каждом пуше.</p>
+                        </div>
+                    </div>
+                    <div class="feature">
+                        <div class="feature__num">05</div>
+                        <div class="feature__content">
+                            <h3>GigaIDE Cloud</h3>
+                            <p>Облачная среда разработки запускается одной кнопкой из любого репозитория. Доступна разработка на Python и других популярных языках[reference:7].</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Рабочий процесс -->
+        <section id="workflow" class="section">
+            <div class="container">
+                <div class="section__header">
+                    <span class="section__tag">Практика</span>
+                    <h2 class="section__title">Командный workflow для Python-проекта</h2>
+                    <p class="section__desc">Типичный цикл совместной работы с GitVerse: от создания ветки до слияния в основную ветку.</p>
+                </div>
+                <div class="steps">
+                    <div class="step">
+                        <div class="step__badge">Шаг 1</div>
+                        <h3>Клонируйте репозиторий</h3>
+                        <p>Получите копию проекта на локальную машину и настройте Git и SSH-ключ для безопасной аутентификации[reference:8].</p>
+                    </div>
+                    <div class="step">
+                        <div class="step__badge">Шаг 2</div>
+                        <h3>Создайте feature-ветку</h3>
+                        <p>Ответвляйтесь от <code>main</code> или <code>master</code>. Работайте независимо, не влияя на код коллег[reference:9].</p>
+                    </div>
+                    <div class="step">
+                        <div class="step__badge">Шаг 3</div>
+                        <h3>Разрабатывайте и коммитьте</h3>
+                        <p>Делайте атомарные коммиты с понятными сообщениями. GitVerse отследит каждое изменение и автора[reference:10].</p>
+                    </div>
+                    <div class="step">
+                        <div class="step__badge">Шаг 4</div>
+                        <h3>Откройте запрос на слияние</h3>
+                        <p>Отправьте ветку на GitVerse и создайте PR. Коллеги проведут код-ревью и оставят комментарии[reference:11].</p>
+                    </div>
+                    <div class="step">
+                        <div class="step__badge">Шаг 5</div>
+                        <h3>Слейте изменения</h3>
+                        <p>После успешного ревью и прохождения CI-проверок влейте ветку в основную. История сохранится полностью.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CI/CD -->
+        <section id="cicd" class="section section--alt">
+            <div class="container">
+                <div class="section__header">
+                    <span class="section__tag">Автоматизация</span>
+                    <h2 class="section__title">CI/CD для Python-проекта в GitVerse</h2>
+                    <p class="section__desc">
+                        Настройте автоматический запуск тестов и линтеров при каждом пуше. 
+                        GitVerse предоставляет встроенный механизм Workflow и готовые шаблоны для Python.
+                    </p>
+                </div>
+                <div class="cicd-layout">
+                    <div class="cicd-code">
+                        <div class="cicd-code__bar">.gitverse/workflows/python-ci.yml</div>
+                        <pre><code><span class="c-keyword">name</span>: Python CI
+
+<span class="c-keyword">on</span>:
+  <span class="c-keyword">push</span>:
+    <span class="c-keyword">branches</span>: [ main, feature/* ]
+  <span class="c-keyword">pull_request</span>:
+    <span class="c-keyword">branches</span>: [ main ]
+
+<span class="c-keyword">jobs</span>:
+  <span class="c-keyword">test</span>:
+    <span class="c-keyword">runs-on</span>: ubuntu-latest
+    <span class="c-keyword">steps</span>:
+      - <span class="c-keyword">uses</span>: actions/checkout@v4
+      - <span class="c-keyword">uses</span>: actions/setup-python@v5
+        <span class="c-keyword">with</span>:
+          <span class="c-keyword">python-version</span>: <span class="c-string">'3.12'</span>
+      - <span class="c-keyword">name</span>: Установка зависимостей
+        <span class="c-keyword">run</span>: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+      - <span class="c-keyword">name</span>: Линтинг
+        <span class="c-keyword">run</span>: |
+          pip install flake8
+          flake8 .
+      - <span class="c-keyword">name</span>: Тесты
+        <span class="c-keyword">run</span>: |
+          pip install pytest
+          pytest</code></pre>
+                    </div>
+                    <div class="cicd-info">
+                        <h3>Что даёт CI/CD вашей команде</h3>
+                        <ul class="check-list">
+                            <li>Автоматическая проверка синтаксиса и стиля кода</li>
+                            <li>Запуск <code>pytest</code> при каждом изменении</li>
+                            <li>Раннее обнаружение ошибок до слияния в main</li>
+                            <li>Совместимость с GitHub Actions — можно использовать готовые actions[reference:13]</li>
+                            <li>Готовые стартовые шаблоны для Django, Flask и FastAPI</li>
+                        </ul>
+                        <p class="cicd-note">
+                            💡 Файл workflow размещается в каталоге <code>.gitverse/workflows/</code> вашего репозитория.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section id="faq" class="section">
+            <div class="container">
+                <div class="section__header">
+                    <span class="section__tag">Вопросы</span>
+                    <h2 class="section__title">Частые вопросы</h2>
+                </div>
+                <div class="faq" id="faqContainer">
+                    <div class="faq__item">
+                        <button class="faq__question">
+                            Можно ли перенести существующий Python-проект с GitHub?
+                            <span class="faq__icon">+</span>
+                        </button>
+                        <div class="faq__answer">
+                            <p>Да. GitVerse поддерживает импорт репозиториев из GitHub, GitLab и Gitea. Копируются не только файлы, но и вся история изменений, ветки и коммиты[reference:15]. В шапке страницы нажмите «+» → «Импорт репозитория» и следуйте инструкции.</p>
+                        </div>
+                    </div>
+                    <div class="faq__item">
+                        <button class="faq__question">
+                            Нужно ли переучивать команду работе с Git?
+                            <span class="faq__icon">+</span>
+                        </button>
+                        <div class="faq__answer">
+                            <p>Нет. GitVerse полностью совместим с Git. Все привычные команды (<code>clone</code>, <code>commit</code>, <code>push</code>, <code>pull</code>, <code>branch</code>, <code>merge</code>) работают без изменений[reference:16]. Можно продолжать использовать локальный Git-клиент или IDE.</p>
+                        </div>
+                    </div>
+                    <div class="faq__item">
+                        <button class="faq__question">
+                            Подходит ли GitVerse для небольших команд и учебных проектов?
+                            <span class="faq__icon">+</span>
+                        </button>
+                        <div class="faq__answer">
+                            <p>Безусловно. Платформа подходит как для индивидуальных разработчиков, так и для крупных команд[reference:17]. Для учебных проектов есть бесплатные публичные репозитории и стартовые шаблоны CI/CD.</p>
+                        </div>
+                    </div>
+                    <div class="faq__item">
+                        <button class="faq__question">
+                            Как настроить защиту основной ветки от случайных пушей?
+                            <span class="faq__icon">+</span>
+                        </button>
+                        <div class="faq__answer">
+                            <p>В настройках репозитория можно включить защиту ветки: запретить прямые пуши, требовать прохождения CI-проверок и обязательного код-ревью перед слиянием. Это стандартная практика для командной разработки.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__inner">
+            <p>© 2025 GitVerse Guide. Информационный проект о командной разработке на Python.</p>
+            <p class="footer__note">GitVerse — платформа для работы с кодом «всё в одном»: Git, CI/CD, GigaCode и GigaIDE Cloud.</p>
+        </div>
+    </footer>
+
+    <button class="scroll-top" id="scrollTop" aria-label="Наверх">↑</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
